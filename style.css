@@ -126,7 +126,7 @@ button[type=submit]:active { transform: translate(2px, 2px); }
 /* 캐릭터들: 꼭대기(리스) · 왼쪽(눈사람, 산타 토끼) · 오른쪽(산타 할아버지). 모두 트리 앞 */
 #tree-wrap { margin-top: 64px; }
 .pal { position: absolute; height: auto; z-index: 7; filter: drop-shadow(0 0 10px #ffb54766) drop-shadow(2px 4px 2px #0007); }
-.topper { left: 134px; top: -68px; width: 92px; z-index: 5; filter: drop-shadow(0 0 14px #ffd66bcc) drop-shadow(0 0 4px #fff6); animation: halo 2.6s ease-in-out infinite alternate; }
+.topper { left: 134px; top: -68px; width: 92px; z-index: 5; filter: drop-shadow(0 0 14px #ffd66bcc) drop-shadow(0 0 4px #fff6); }
 .snowman { left: -8px; top: 296px; width: 92px; }
 .bunny { left: 64px; top: 314px; width: 88px; z-index: 8; }
 .santa { left: 252px; top: 288px; width: 112px; }
