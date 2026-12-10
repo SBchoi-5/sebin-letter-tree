@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>세빈의 편지 트리</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ribbon"></div>
+  <div id="sky" aria-hidden="true"></div>
+  <div id="moon" aria-hidden="true"></div>
+
+  <main>
+    <p class="kicker">★ MERRY CHRISTMAS ★</p>
+    <h1>세빈의 편지 트리</h1>
+    <p class="sub">편지를 쓰면 트리에 <b>장식</b>으로 걸려요.<br>장식을 누르면 편지가 열려요.</p>
+
+    <div id="tree-wrap">
+      <div id="tree" aria-hidden="true"></div>
+      <div id="decor"></div>
+      <div class="mascot-shadow" aria-hidden="true"></div>
+      <img class="mascot" alt="손을 번쩍 든 하얀 캐릭터" width="96" height="85">
+    </div>
+    <p id="count">편지 0통</p>
+
+    <form id="form" autocomplete="off">
+      <label for="name">보내는 사람 이름</label>
+      <input id="name" maxlength="12" placeholder="예: 루돌프" required>
+      <label for="msg">편지</label>
+      <textarea id="msg" maxlength="300" placeholder="트리에 걸 편지를 써 주세요" required></textarea>
+      <button type="submit">편지 달기</button>
+      <p id="err" role="alert"></p>
+    </form>
+  </main>
+
+  <div class="ground" aria-hidden="true"></div>
+
+  <div id="modal" hidden>
+    <div class="paper" role="dialog" aria-modal="true">
+      <p class="from"></p>
+      <p class="body"></p>
+      <button type="button" id="close">닫기</button>
+    </div>
+  </div>
+
+  <script src="character.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
