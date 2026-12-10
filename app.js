@@ -159,11 +159,6 @@
       e.appendChild(bow);
     });
 
-    // 7) 꼭대기 별
-    var top = layer('topstar');
-    top.style.boxShadow = shadow([
-      '....Y....', '....Y....', '...YYY...', 'YYYYYYYYY', '.YYYYYYY.', '..YYYYY..', '.YYY.YYY.', '.YY...YY.'
-    ], { Y: '#ffd66b' }, 6);
   }
 
   // ---- 하늘 ----
@@ -175,9 +170,10 @@
       d.style.cssText = 'left:' + Math.random() * 100 + '%;top:' + Math.random() * 90 + '%;width:' + s + 'px;height:' + s + 'px;animation-delay:' + Math.random() * 3 + 's';
       sky.appendChild(d);
     }
-    for (i = 0; i < 40; i++) {
+    for (i = 0; i < 90; i++) {
       d = document.createElement('div'); d.className = 'flake';
-      d.style.cssText = 'left:' + Math.random() * 100 + '%;top:-10px;width:4px;height:4px;animation-duration:' + (8 + Math.random() * 10) + 's;animation-delay:-' + Math.random() * 15 + 's';
+      var fs = 3 + Math.random() * 8;
+      d.style.cssText = 'left:' + Math.random() * 100 + '%;top:-14px;width:' + fs + 'px;height:' + fs + 'px;opacity:' + (0.55 + Math.random() * 0.45) + ';--dx:' + ((Math.random() * 90) - 45) + 'px;animation-duration:' + (9 + Math.random() * 12) + 's;animation-delay:-' + Math.random() * 20 + 's' + (fs > 8 ? ';filter:blur(1px)' : '');
       sky.appendChild(d);
     }
     document.getElementById('moon').style.boxShadow = shadow([
