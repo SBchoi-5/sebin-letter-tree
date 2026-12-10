@@ -259,10 +259,6 @@
       .then(function () { btn.disabled = false; });
   });
 
-  // 캐릭터(누끼 PNG)는 character.js 의 글자 덩어리를 이어 붙여 그린다
-  var mascot = document.querySelector('.mascot');
-  if (mascot && window.CHAR_B64) mascot.src = 'data:image/png;base64,' + window.CHAR_B64.join('');
-
   drawSky();
   drawTree();
   fetchLetters();
