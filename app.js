@@ -111,7 +111,7 @@
     var lightsA = [], lightsB = [];
     grid.forEach(function (r, y) {
       r.forEach(function (c, x) {
-        if ('gdl'.indexOf(c) >= 0 && hash(x * 3, y * 7) % 9 === 0) ((x + y) % 2 ? lightsA : lightsB).push([x, y]);
+        if (y >= 5 && 'gdl'.indexOf(c) >= 0 && hash(x * 3, y * 7) % 9 === 0) ((x + y) % 2 ? lightsA : lightsB).push([x, y]);
       });
     });
 
